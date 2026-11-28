@@ -657,7 +657,9 @@ public class DietTagsProvider extends ItemTagsProvider {
         "minecolonies:sugary_bread",
         "minecolonies:golden_bread",
         "minecolonies:chorus_bread",
-        "largemeals:omurice"
+        "largemeals:omurice",
+        "someassemblyrequired:burger_bun_top",
+        "someassemblyrequired:burger_bun_bottom"
     );
 
     for (String element : optionalElements) {

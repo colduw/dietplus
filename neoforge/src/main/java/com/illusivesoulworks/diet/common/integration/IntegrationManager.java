@@ -21,10 +21,17 @@ import net.neoforged.fml.ModList;
 
 public class IntegrationManager {
   private static boolean isCuriosLoaded;
+  private static boolean isSomeAssemblyRequiredLoaded;
+
   public static void setup() {
     isCuriosLoaded = ModList.get().isLoaded("curios");
+    isSomeAssemblyRequiredLoaded = ModList.get().isLoaded("someassemblyrequired");
   }
+
   public static boolean isCuriosLoaded() {
     return isCuriosLoaded;
+  }
+  public static boolean isSomeAssemblyRequiredLoaded() {
+    return isSomeAssemblyRequiredLoaded;
   }
 }

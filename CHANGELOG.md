@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 Prior to version 2.0.0, this project used MCVERSION-MAJORMOD.MAJORAPI.MINOR.PATCH.
 
+## [2.2.1] - 2026.11.28
+### Changed
+- (1.21.1 NeoForge) Added compatibility with [Create: Some Assembly Required](https://www.curseforge.com/minecraft/mc-mods/some-assembly-required)
+- Separate update JSONs per loader
+
 ## [2.2.0] - 2026.11.04
 ### Changed
 - Added `display_name` to groups, to make it easier to add new ones via datapacks, instead of having to create resource packs.

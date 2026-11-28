@@ -27,6 +27,7 @@ import com.illusivesoulworks.diet.common.config.DietConfigLoader;
 import com.illusivesoulworks.diet.common.data.group.DietGroups;
 import com.illusivesoulworks.diet.common.data.suite.DietSuites;
 import com.illusivesoulworks.diet.common.integration.IntegrationManager;
+import com.illusivesoulworks.diet.common.integration.SomeAssemblyRequiredIntegration;
 import com.illusivesoulworks.diet.common.network.DietNeoForgeNetwork;
 import com.illusivesoulworks.diet.common.util.DietOverride;
 import com.illusivesoulworks.diet.common.util.DietValueGenerator;
@@ -75,6 +76,7 @@ public class DietNeoForgeMod {
     eventBus.addListener(this::setup);
     eventBus.addListener(this::process);
     eventBus.addListener(this::gatherData);
+    eventBus.addListener(SomeAssemblyRequiredIntegration::InterModEnqueue);
     DietCapability.ATTACHMENT_TYPE_DEFERRED_REGISTER.register(eventBus);
     eventBus.addListener(DietNeoForgeNetwork::setup);
     eventBus.addListener(this::modifyAttributes);
