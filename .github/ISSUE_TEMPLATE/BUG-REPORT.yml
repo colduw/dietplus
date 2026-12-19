@@ -1,9 +1,9 @@
 name: Bug Report
 description: Create a report for bugs, crashes, and other unintended behavior
 title: "[Bug]: "
-labels: ["type: bug", "status: triage"]
+labels: ["bug"]
 assignees:
-  - TheIllusiveC4
+  - colduw
 body:
   - type: markdown
     attributes:
@@ -15,10 +15,21 @@ body:
       label: Minecraft Version
       description: What version of Minecraft are you running? (Unlisted versions are unsupported)
       options:
-        - 1.20.1
-        - 1.19.2
-        - 1.18.2
-        - 1.16.5
+        - 1.20.2
+        - 1.20.3
+        - 1.20.4
+        - 1.20.6
+        - 1.21.1
+        - 1.21.4
+        - 1.21.5
+        - 1.21.6 - 1.21.8
+        - 1.21.9
+        - 1.21.10
+        - 1.21.11
+        - 26.1 - 26.1.2
+        - 26.2
+        - 26.3
+
     validations:
       required: true
   - type: textarea
@@ -50,7 +61,7 @@ body:
       options:
         - Fabric
         - Forge
-        - Quilt
+        - NeoForge
     validations:
       required: true
   - type: input
@@ -66,7 +77,7 @@ body:
     id: modloader-api-version
     attributes:
       label: API Version
-      description: Which API version of the above loader are you using? (Fabric API on Fabric, QSL/QFAPI on Quilt, N/A on Forge)
+      description: Which API version of the above loader are you using? (only applies to Fabric)
       placeholder: |
         Example: Fabric API 0.40.1
   - type: input
@@ -85,7 +96,4 @@ body:
       description: |
         Please share any relevant log outputs using a paste site:
         » GitHub Gist
-        » Paste.gg
-        » Paste.ee
-        » Pastebin.com
-        » Hastebin.com
+        » mclo.gs
