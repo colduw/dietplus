@@ -66,14 +66,18 @@ repositories {
     minecraft.mavenizer(it)
     maven fg.forgeMaven
     maven fg.minecraftLibsMaven
+
+    flatDir {
+        dirs "./lib"
+    }
 }
 
 dependencies {
     implementation minecraft.dependency("net.minecraftforge:forge:${minecraft_version}-${forge_version}")
     compileOnly project(":common")
 
-    implementation(group: 'com.illusivesoulworks.spectrelib', name: 'spectrelib-forge', version: "${spectrelib_version}")
-    jarJar(implementation(group: 'com.illusivesoulworks.spectrelib', name: 'spectrelib-forge', version: "${spectrelib_version}"))
+    implementation(group: 'com.illusivesoulworks.spectrelib', name: 'spectrelib-forge', version: "0.22.0+26.2")
+    jarJar(implementation(group: 'com.illusivesoulworks.spectrelib', name: 'spectrelib-forge', version: "0.22.0+26.2"))
 }
 
 tasks.named('compileJava', JavaCompile) {
@@ -145,7 +149,7 @@ publishMods {
         accessToken = providers.environmentVariable("CURSEFORGE_TOKEN")
         projectId = "${curseforge_id}"
         minecraftVersionList("${curseforge_version_list}")
-        javaVersions.add(JavaVersion.VERSION_21)
+        javaVersions.add(JavaVersion.VERSION_25)
         client = true
         server = true
     }

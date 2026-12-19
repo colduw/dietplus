@@ -35,18 +35,19 @@ neoForge {
     }
 }
 
+repositories {
+    flatDir {
+        dirs "./lib"
+    }
+}
+
 dependencies {
     compileOnly project(":common")
 
     implementation "curse.maven:curios-309927:${curios_version}"
 
-    implementation(group: 'com.illusivesoulworks.spectrelib', name: 'spectrelib-neoforge', version: "${spectrelib_version}")
-    jarJar(implementation(group: 'com.illusivesoulworks.spectrelib', name: 'spectrelib-neoforge')) {
-        version {
-            strictly "${spectrelib_range}"
-            prefer "${spectrelib_version}"
-        }
-    }
+    implementation(group: 'com.illusivesoulworks.spectrelib', name: 'spectrelib-neoforge', version: '0.22.0+26.2')
+    jarJar(implementation(group: 'com.illusivesoulworks.spectrelib', name: 'spectrelib-neoforge', version: '0.22.0+26.2'))
 }
 
 tasks.named('compileJava', JavaCompile) {
@@ -104,7 +105,7 @@ publishMods {
         accessToken = providers.environmentVariable("CURSEFORGE_TOKEN")
         projectId = "${curseforge_id}"
         minecraftVersionList("${curseforge_version_list}")
-        javaVersions.add(JavaVersion.VERSION_21)
+        javaVersions.add(JavaVersion.VERSION_25)
         client = true
         server = true
     }

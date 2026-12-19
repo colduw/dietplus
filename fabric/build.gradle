@@ -29,13 +29,13 @@ dependencies {
     // temporary cheap fix
     // "minecraft": "~26.1" -> "minecraft": "~26.2"
     // implementation group: 'com.illusivesoulworks.spectrelib', name: 'spectrelib-fabric', version: "${spectrelib_range}"
-    implementation name: 'spectrelib-fabric-0.21.0+26.1.2'
+    implementation name: 'spectrelib-fabric-0.22.0+26.2'
 
     // Embedded
     include "org.ladysnake.cardinal-components-api:cardinal-components-base:${cca_version}"
     include "org.ladysnake.cardinal-components-api:cardinal-components-entity:${cca_version}"
     //include group: 'com.illusivesoulworks.spectrelib', name: 'spectrelib-fabric', version: "${spectrelib_version}"
-    include name: 'spectrelib-fabric-0.21.0+26.1.2'
+    include name: 'spectrelib-fabric-0.22.0+26.2'
 }
 
 loom {
@@ -102,7 +102,7 @@ publishMods {
         accessToken = providers.environmentVariable("CURSEFORGE_TOKEN")
         projectId = "${curseforge_id}"
         minecraftVersionList("${curseforge_version_list}")
-        javaVersions.add(JavaVersion.VERSION_21)
+        javaVersions.add(JavaVersion.VERSION_25)
         client = true
         server = true
     }
